@@ -1,0 +1,2 @@
+ENGINE_VERSION = "0.1.0"
+PLAN_SCHEMA_VERSION = "slate-analytics-1"
